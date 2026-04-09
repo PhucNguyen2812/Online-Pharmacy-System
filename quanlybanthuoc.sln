@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "quanlybanthuoc", "quanlybanthuoc\quanlybanthuoc.csproj", "{8988CC40-53D2-4D70-B278-231DB06C0AFF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "quanlybanthuoc.Tests", "quanlybanthuoc.Tests\quanlybanthuoc.Tests.csproj", "{2285FB0E-3C8E-454D-B3D3-A196A7AD8E99}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8988CC40-53D2-4D70-B278-231DB06C0AFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8988CC40-53D2-4D70-B278-231DB06C0AFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8988CC40-53D2-4D70-B278-231DB06C0AFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8988CC40-53D2-4D70-B278-231DB06C0AFF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2285FB0E-3C8E-454D-B3D3-A196A7AD8E99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2285FB0E-3C8E-454D-B3D3-A196A7AD8E99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2285FB0E-3C8E-454D-B3D3-A196A7AD8E99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2285FB0E-3C8E-454D-B3D3-A196A7AD8E99}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7FFCC319-1468-468A-B0D0-5C542992C215}
+	EndGlobalSection
+EndGlobal
